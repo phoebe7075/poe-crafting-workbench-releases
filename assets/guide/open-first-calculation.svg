@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="42" viewBox="0 0 184 42" role="img" aria-labelledby="title">
+  <title id="title">첫 계산 따라 하기</title>
+  <rect x="0.5" y="0.5" width="183" height="41" rx="7" fill="#ddb98e" stroke="#9c7954"/>
+  <text x="16" y="21" dominant-baseline="middle" font-family="system-ui, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" fill="#172025">첫 계산 따라 하기</text>
+  <path d="M152 21h14m-6-6 6 6-6 6" fill="none" stroke="#172025" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
